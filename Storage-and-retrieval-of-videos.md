@@ -1,3 +1,5 @@
+## Getting Data from local Database Server and display in tableView.
+
 For better user experience we are going to store video data locally(Core Data). So the typical Data display flow will be as shown below.
 * On app start, Spawn thread for initialising core data.
 * After finishing initialisation fetch `<=20` videos data.
